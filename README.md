@@ -25,7 +25,7 @@ py -3 -m open_dev_toolkit csv-to-json "sample data\records.csv"
 py -3 -m unittest -v
 ```
 
-`py -3 --version` checks that the launcher can start Python 3. Save the sample from [CSV to JSON example](#csv-to-json-example) as `records.csv` inside a folder named `sample data`. Quote that path so the space stays in the filename. `py -3 -m unittest -v` runs the test suite with the same launcher.
+`py -3 --version` checks that the launcher can start Python 3. Save the sample from [CSV to JSON example](#csv-to-json-example) as `records.csv` inside a folder named `sample data`. Quote the path so PowerShell keeps the space. `py -3 -m unittest -v` runs the test suite with the same launcher.
 
 | Command | Use it to | Example |
 | --- | --- | --- |
